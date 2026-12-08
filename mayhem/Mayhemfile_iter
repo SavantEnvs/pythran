@@ -1,0 +1,7 @@
+project: savantenvs/pythran
+target: pythonic-iter
+
+cmds:
+  - cmd: /mayhem/mayhem/build/fuzz_iter
+    libfuzzer: true
+    timeout: 5

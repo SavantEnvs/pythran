@@ -1,0 +1,7 @@
+project: savantenvs/pythran
+target: pythonic-numpy-manip
+
+cmds:
+  - cmd: /mayhem/mayhem/build/fuzz_numpy_manip
+    libfuzzer: true
+    timeout: 5

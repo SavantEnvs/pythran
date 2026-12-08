@@ -1,0 +1,7 @@
+project: savantenvs/pythran
+target: pythonic-text-io
+
+cmds:
+  - cmd: /mayhem/mayhem/build/fuzz_text_io
+    libfuzzer: true
+    timeout: 5
