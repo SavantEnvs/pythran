@@ -1,0 +1,7 @@
+project: savantenvs/pythran
+target: pythonic-numpy-search
+
+cmds:
+  - cmd: /mayhem/mayhem/build/fuzz_numpy_search
+    libfuzzer: true
+    timeout: 5

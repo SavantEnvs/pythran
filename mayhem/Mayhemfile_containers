@@ -1,0 +1,7 @@
+project: savantenvs/pythran
+target: pythonic-containers
+
+cmds:
+  - cmd: /mayhem/mayhem/build/fuzz_containers
+    libfuzzer: true
+    timeout: 5

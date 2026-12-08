@@ -1,0 +1,10 @@
+#pythran export foo(int list, str)
+#pythran export bar(float[:,:], int:str dict)
+def foo(l, s):
+    d = {}
+    for i, x in enumerate(filter(lambda y: y > 0, l)):
+        d[s[i:]] = x
+    return d, s.split()
+
+def bar(a, d):
+    return a.T.sum() + len(d)

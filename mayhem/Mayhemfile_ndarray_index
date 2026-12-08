@@ -1,0 +1,7 @@
+project: savantenvs/pythran
+target: pythonic-ndarray-index
+
+cmds:
+  - cmd: /mayhem/mayhem/build/fuzz_ndarray_index
+    libfuzzer: true
+    timeout: 5
